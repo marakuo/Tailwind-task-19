@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind</title>
+    <!-- tailwind js -->
+    <script src="./js/browser@4.js"></script>
+</head>
+
+<body>
+    <!-- Files:
+    browser@4.js
+ 
+        xs  ===> 1px    : 640px    ===>  1   1   1   1   1   1
+        sm  ===> 640px  : 768px    ===>  2   2   2
+        md  ===> 768px  : 1024px   ===>  3   3
+        lg  ===> 1024px : 1280px   ===>  4   2(5th, 6th)
+        xl  ===> 1280px : 1536px   ===>  6
+        2xl ===> 1536px : infinite -->
+    <div class="w-[90%] m-auto">
+        <div class="grid xl:grid-cols-6 lg:grid-cols-4 md:grid-cols-3 sm:grid-cols-2">
+            <h1>Lorem, ipsum.1</h1>
+            <h1>Lorem, ipsum.2</h1>
+            <h1>Lorem, ipsum.3</h1>
+            <h1>Lorem, ipsum.4</h1>
+            <div class="xl:col-span-1 lg:col-span-2 md:col-span-1 ">
+                <h1>Lorem, ipsum.5</h1>
+            </div>
+            <div class="xl:col-span-1 lg:col-span-2 md:col-span-1 ">
+                <h1>Lorem, ipsum.6</h1>
+            </div>
+
+        </div>
+    </div>
+
+
+
+
+</body>
+
+</html>
